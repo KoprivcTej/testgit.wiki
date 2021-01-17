@@ -7,7 +7,7 @@ PC Shop je specialist na področju sveta prenosnikov. Smo največji dobavitelj i
 S pomočjo raznih iskalnih filtrov lahko najdete željene prenosnike ali pa primerjate računalnike med sabo. Vsak od izdelkov ima podroben opis ter možnost ogleda slik. Filtriranje omogoča, da najdete prenosnik z željenim procesorjem, pomnilnikom, zaslonom, grafično kartico...
 
 ## Dostava
-Izdelek ob prejemu naročila čimprej odpošljemo, če je ta na zalogi. Če izdelek ni na zalogi vas ob tem pravočasno obvestimo ter navedemo datum dobave. Izdeleke pošiljamo po celotni Sloveniji s časom dostave do 5 dni oz. odvisno od zaloge.
+Izdelek ob prejemu naročila čimprej odpošljemo, če je ta na zalogi. Če izdelek ni na zalogi vas ob tem obvestimo ter navedemo datum dobave. Izdelke pošiljamo po celotni Sloveniji s časom dostave do 5 dni.
 
 ## Možnosti plačila
 Ponujamo več vrst plačila. Plačate lahko po povzetju, Paypalom ter bančno kartico.
